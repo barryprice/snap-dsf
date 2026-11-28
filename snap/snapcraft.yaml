@@ -19,6 +19,13 @@ adopt-info: diff-so-fancy
 confinement: strict
 grade: stable
 base: core26
+platforms:
+  amd64:
+  arm64:
+  armhf:
+  ppc64el:
+  riscv64:
+  s390x:
 
 apps:
   diff-so-fancy:
